@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -E \"\\\\.\\(xml|json|properties\\)$\")",
+      "Bash(./gradlew composeApp:compileKotlinAndroid)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Program Files/Android/Android Studio/**)",
+      "Bash(where java:*)",
+      "Bash(export JAVA_HOME=\"C:/Program Files/Android/Android Studio/jbr\")",
+      "Bash(./gradlew composeApp:compileDebugKotlinAndroid)"
+    ]
+  }
+}
